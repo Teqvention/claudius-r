@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --turbopack)",
+      "Read(//c/Users/jerom/Desktop/Backup/Projects/Erik/Nutrimaxx/**)",
+      "Bash(npx create-next-app@latest trend-monitoring --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --turbopack)",
+      "Bash(printf 'N\\\\nY\\\\n')",
+      "Bash(npx create-next-app@latest trend-monitoring --ts --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --turbopack)",
+      "Bash(yes \"\")",
+      "Bash(shopt -s dotglob)",
+      "Bash(mv \"C:/Users/jerom/Desktop/Backup/Projects/Erik/Nutrimaxx/trend-monitoring\"/* \"C:/Users/jerom/Desktop/Backup/Projects/Erik/Nutrimaxx/Trend Monitoring/\")",
+      "Bash(rmdir \"C:/Users/jerom/Desktop/Backup/Projects/Erik/Nutrimaxx/trend-monitoring\")",
+      "Bash(npx shadcn@latest init --defaults)",
+      "mcp__plugin_github_github__issue_write",
+      "mcp__plugin_github_github__sub_issue_write"
+    ]
+  }
+}
